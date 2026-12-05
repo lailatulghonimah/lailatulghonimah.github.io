@@ -116,6 +116,15 @@ h1 {
   font-weight: bold;
   margin-bottom: 18px;
 }
+.profile-photo {
+  width: 100%;
+  max-width: 260px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
 .hero-card strong { color: var(--dark); font-size: 18px; }
 .hero-card span { color: var(--muted); font-size: 13px; }
 section { padding: 75px 0; scroll-margin-top: 70px; }
@@ -254,7 +263,11 @@ footer {
       </div>
     </div>
     <div class="hero-card">
-      <div class="avatar">LG</div>
+      <img
+       src="profile-laila.jpg"
+       alt="Lailatul Ghonimah"
+       class="profile-photo"
+      >
       <strong>Lailatul Ghonimah</strong>
       <span>Environmental Engineering</span>
       <span>Universitas Pertamina · GPA 3.81/4.00</span>
